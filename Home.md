@@ -1,0 +1,5 @@
+Welcome to the SWE-A1 wiki!
+
+GROUP NAME: GIT GIRLS
+GROUP MEMBER: BSEF20A020 NOOR FATIMA 
+              BSEF20A049 Laiba Liaquat
